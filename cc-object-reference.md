@@ -1,0 +1,8 @@
+* `cc` *object* Root cutie clicker object.
+  * `init` *function* Initialization function for first launching cutie clicker.
+  * `ls` *object* Rhaboo localStorage object.
+    * `v` *number* Data version number.
+    * `d` *object* Stores all data cutie clicker needs to save.
+  * `ss` *object* Rhaboo sessionStorage object.
+    * `v` *number* Data version number.
+    * `d` *object* Stores all data cutie clicker needs to save.

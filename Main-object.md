@@ -7,5 +7,6 @@
     * `v` *number* Data version number.
     * `d` *object* Stores all data cutie clicker needs to save.
   * `stats` *object* Player manipulation
+    * `clicks` *function* Get / set click count
   * `util` *object* Helper methods
     * `rhanum` *function* Gets / sets numbers in data

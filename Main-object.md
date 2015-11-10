@@ -8,4 +8,4 @@
     * `v` *number* Data version number.
     * `d` *object* Stores all data cutie clicker needs to save.
   * `stats` *object* Used to store statistics about the player
-    * `clicks` *SchemeNumber* Number of player clicks
+    * `clicks` *function* Helper method for dealing with player clicks

@@ -6,5 +6,6 @@
   * `ss` *object* Rhaboo sessionStorage object.
     * `v` *number* Data version number.
     * `d` *object* Stores all data cutie clicker needs to save.
+  * `stats` *object* Player manipulation
   * `util` *object* Helper methods
     * `rhanum` *function* Gets / sets numbers in data

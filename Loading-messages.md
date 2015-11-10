@@ -1,5 +1,6 @@
-* ✓ `&#10003;` Loading process queue
+* ⑨ `&#9320;` schemeNumber
+* ♼ `&#9852;` Loading process queue
+* ♽ `&#9853;` Data update
+* ⛃ `&#9923;` Rhaboo
 * ❏ `&#10063;` Duplicate instance checker
 * ⭃ `&#11075;` lz-string
-* ⛃ `&#9923;` Rhaboo
-* ♺ `&#9850;` Data update

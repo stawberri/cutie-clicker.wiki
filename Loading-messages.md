@@ -4,5 +4,6 @@
 * ♽ `&#9853;` Data update
 * ⛁ `&#9921;` Data update processing (persistent)
 * ⛃ `&#9923;` Rhaboo
+* ⛓ `&#9939;` cc.util
 * ❏ `&#10063;` Duplicate instance checker
 * ⭃ `&#11075;` lz-string

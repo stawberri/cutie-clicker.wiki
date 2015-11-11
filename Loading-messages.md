@@ -7,3 +7,4 @@
 * ⛓ `&#9939;` cc.util
 * ❏ `&#10063;` Duplicate instance checker
 * ⭃ `&#11075;` lz-string
+* 🎮 `&#127918;` cc.stats

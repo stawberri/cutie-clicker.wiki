@@ -3,7 +3,6 @@
     * string *function* Cutie class for each cutie type
       * `rarity` *number* Rarity of cutie
     * `add` *function* Adds a cutie
-    * `current` *function* Fetches current cuties array
     * `list` *function* Fetches cutie data (not instances)
     * `m` `l` `r` *function* Get current cuties
   * `init` *function* Initialization function for first launching cutie clicker.

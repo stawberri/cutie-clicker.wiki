@@ -2,7 +2,7 @@
   * `clicks` *number* Number of clicks cutie-clicker has received.
   * `cuties` *array* Array of cuties
     * n *object* A cutie
-      * `cutie` Cutie number
-      * `lv` LV
-      * `xp` XP
+      * `cutie` *string* Cutie type
+      * `lv` *SchemeNumber* LV
+      * `xp` *SchemeNumber* XP
 * `ss.d` *object* Root sessionStorage object.

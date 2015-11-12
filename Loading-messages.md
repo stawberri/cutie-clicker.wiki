@@ -1,6 +1,6 @@
 * ⑨ `&#9320;` schemeNumber
 * ☀ `&#9728;` Data update processing (perishable)
-* ♥ `&#9829;` 
+* ♥ `&#9829;` cc.cuties
 * ♼ `&#9852;` Loading process queue
 * ♽ `&#9853;` Data update
 * ⛁ `&#9921;` Data update processing (persistent)

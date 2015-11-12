@@ -3,8 +3,9 @@
     * string *function* Cutie class for each cutie type
       * `rarity` *number* Rarity of cutie
     * `add` *function* Adds a cutie
+    * `current` *function* Fetches current cuties array
     * `list` *function* Fetches cutie data (not instances)
-    * `l` `m` `r` *function* Get current cuties
+    * `m` `l` `r` *function* Get current cuties
   * `init` *function* Initialization function for first launching cutie clicker.
   * `ls` *object* Rhaboo localStorage object.
     * `v` *number* Data version number.

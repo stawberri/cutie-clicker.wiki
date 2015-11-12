@@ -1,7 +1,7 @@
 * `ls.d` *object* Root localStorage object.
   * `clicks` *number* Number of clicks cutie-clicker has received.
   * `cuties` *object* Cutie data
-    * `equip` *array* Array of current cutie indices
+    * `current` *array* Array of current cutie indices
       * number *number* A cutie index 
     * `list` *array* Array of cuties
       * number *object* A cutie

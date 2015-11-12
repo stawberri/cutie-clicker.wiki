@@ -1,5 +1,7 @@
 * `cc` *object* Root cutie clicker object.
   * `cuties` *function* Creates a cutie instance from cutie data
+    * string *function* Cutie class for each cutie type
+      * rarity *number* Rarity of cutie
     * add *function* Adds a cutie
     * list *function* Fetches cutie data (not instances)
   * `init` *function* Initialization function for first launching cutie clicker.

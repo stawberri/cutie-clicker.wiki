@@ -7,5 +7,5 @@
       * number *object* A cutie
         * `cutie` *string* Cutie type
         * `lv` *SchemeNumber* LV
-        * `xp` *SchemeNumber* XP
+  * `xp` *SchemeNumber* XP
 * `ss.d` *object* Root sessionStorage object.

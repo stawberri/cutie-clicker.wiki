@@ -8,9 +8,9 @@
 # Game (Structure)
 * `#layer-background` Layer behind cuties
 * `#layer-cutie` Layer cuties go on
-  * `#cutie-view` *cutie event classes* Cuties go inside this container. Contains padding to keep
+  * `#cutie-view` *cutie event* Cuties go inside this container. Contains padding to keep
     stuff from overlapping with other layers.
-    * `.cutie-display` `#cutie-l` `#cutie-r` `#cutie-m` *cutie type classes* Displayers for cuties.
+    * `.cutie-display` `#cutie-l` `#cutie-r` `#cutie-m` *cutie type* Displayers for cuties.
       * `.cutie-embed` jquery load element for cuties. First safe element for cutie css files to manipulate 
 * `#layer-foreground` Layer in front of cuties
 * `#layer-ui` Layer UI elements go on

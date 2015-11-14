@@ -1,4 +1,4 @@
-# Drop Rarities
+# Rarities
 
 1. Violet (napkin)
 1. Azure (lined)

@@ -1,4 +1,6 @@
-1. Brown (napkin)
-1. Blue (lined paper)
-1. Yellow (post-it)
-1. White (business card)
+1. Violet
+1. Azure
+1. Spring Green
+1. Chartreuse
+1. Orange
+1. Rose

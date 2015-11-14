@@ -21,5 +21,5 @@
 * *cutie type*
   * `.|cutie type id|`
 * *cutie event*
-  * `.recent-click` There was a click recently (removed with timeout)
   * `.mousedown` Mouse is currently held down over cutie
+  * `.recent-click` Mouse was (or is) held down recently (removed with timeout)

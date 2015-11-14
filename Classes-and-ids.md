@@ -6,9 +6,10 @@
   * `#nojs` Link to enable-javascript.com
 
 # Game (Structure)
+* `body` *cutie event*
 * `#layer-background` Layer behind cuties
 * `#layer-cutie` Layer cuties go on
-  * `#cuties` *cutie event* Cuties go inside this container. Contains padding to keep
+  * `#cuties` Cuties go inside this container. Contains padding to keep
     stuff from overlapping with other layers.
     * `.cutie-view` `#cutie-l` `#cutie-r` `#cutie-m` *cutie type* Displayers for cuties.
       * `.cutie-embed` jquery load element for cuties. First safe element for cutie css files to manipulate 

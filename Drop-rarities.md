@@ -4,3 +4,4 @@
 1. Chartreuse
 1. Orange
 1. Rose
+1. MAGIC

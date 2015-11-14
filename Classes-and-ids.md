@@ -24,3 +24,5 @@
   * `mousedown` Mouse is currently held down over cutie
   * `recent-click` Mouse was (or is) held down recently (removed with timeout)
 * parallax `.parallax-|layer number|`
+  * `.parallax-1` Behind static layer
+  * `.parallax--1` In front of static layer

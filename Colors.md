@@ -1,3 +1,5 @@
+# Drop Rarities
+
 1. Violet (napkin)
 1. Azure (lined)
 1. Spring Green (graph paper)

@@ -9,7 +9,7 @@
 1. Iridescent (magic)
 
 # Primary Stats
-* Lv - Amber
-* HP - Vermilion
-* MP - Teal
-* XP - Magenta
+* ♥ Lv - Amber
+* ♣ HP - Vermilion
+* ♠ MP - Teal
+* ♦ XP - Magenta

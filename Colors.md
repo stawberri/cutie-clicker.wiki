@@ -7,3 +7,9 @@
 1. Orange (wax seal?)
 1. Rose (rose gold?)
 1. Iridescent (magic)
+
+# Primary Stats
+* Lv - Amber
+* HP - Vermilion
+* MP - Teal
+* XP - Magenta

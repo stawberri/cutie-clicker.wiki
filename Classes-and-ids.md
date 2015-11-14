@@ -18,8 +18,7 @@
 * `#layer-effects` Layer for fullscreen, over UI effects
 
 # Game (generic)
-* *cutie type*
-  * `.|cutie type id|`
-* *cutie event*
-  * `.mousedown` Mouse is currently held down over cutie
-  * `.recent-click` Mouse was (or is) held down recently (removed with timeout)
+* *cutie type*: `.cutie-|cutie type id|`
+* *cutie event*: `.ce-|event name|`
+  * `mousedown` Mouse is currently held down over cutie
+  * `recent-click` Mouse was (or is) held down recently (removed with timeout)

@@ -7,13 +7,14 @@
 
 # Game (Structure)
 * `body` *cutie event*
-* `#layer-background` Layer behind cuties
-* `#layer-cutie` Layer cuties go on
-  * `#cuties` Cuties go inside this container. Contains padding to keep
-    stuff from overlapping with other layers.
-    * `.cutie-view` `#cutie-l` `#cutie-r` `#cutie-m` *cutie type*, *rarity* Displayers for cuties.
-      * `.cutie-embed` jquery load element for cuties. First safe element for cutie css files to manipulate 
-* `#layer-foreground` Layer in front of cuties
+* `#layers-under-ui` For pushing everything back (parallax wise) once the menu comes up.
+  * `#layer-background` Layer behind cuties
+  * `#layer-cutie` Layer cuties go on
+    * `#cuties` Cuties go inside this container. Contains padding to keep
+      stuff from overlapping with other layers.
+      * `.cutie-view` `#cutie-l` `#cutie-r` `#cutie-m` *cutie type*, *rarity* Displayers for cuties.
+        * `.cutie-embed` jquery load element for cuties. First safe element for cutie css files to manipulate 
+  * `#layer-foreground` Layer in front of cuties
 * `#layer-ui` Layer UI elements go on
   * `#cutie-clicker` Giant, invisible button that players click on.
   * `#cutie-stats` A container for stats to go in

@@ -16,6 +16,7 @@
 * `#layer-foreground` Layer in front of cuties
 * `#layer-ui` Layer UI elements go on
   * `#cutie-clicker` Giant, invisible button that players click on.
+  * `#cutie-stats` A container for stats to go in
   * `#cutie-bar` Bottom status bar
     * `.cutie-bar-slot` `#cutie-bar-l` `#cutie-bar-r` `#cutie-bar-m` *cutie type*, *rarity* Cutie card holder.
       * `.cutie-card` Actual cutie cards

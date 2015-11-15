@@ -11,12 +11,12 @@
 * `#layer-cutie` Layer cuties go on
   * `#cuties` Cuties go inside this container. Contains padding to keep
     stuff from overlapping with other layers.
-    * `.cutie-view` `#cutie-l` `#cutie-r` `#cutie-m` *cutie type*  *rarity* Displayers for cuties.
+    * `.cutie-view` `#cutie-l` `#cutie-r` `#cutie-m` *cutie type*, *rarity* Displayers for cuties.
       * `.cutie-embed` jquery load element for cuties. First safe element for cutie css files to manipulate 
 * `#layer-foreground` Layer in front of cuties
 * `#layer-ui` Layer UI elements go on
   * `#cutie-bar` Bottom status bar
-    * `.cutie-bar-slot` `#cutie-bar-l` `#cutie-bar-r` `#cutie-bar-m` *cutie type* *rarity* Cutie card holder.
+    * `.cutie-bar-slot` `#cutie-bar-l` `#cutie-bar-r` `#cutie-bar-m` *cutie type*, *rarity* Cutie card holder.
       * `.cutie-card` Actual cutie cards
 * `#layer-effects` Layer for fullscreen, over UI effects
 

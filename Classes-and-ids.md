@@ -26,6 +26,6 @@
 * *cutie event* `.ce-|event name|`
   * `mousedown` Mouse is currently held down over cutie
   * `recent-click` Mouse was (or is) held down recently (removed with timeout)
-* parallax `.parallax-|layer number|`
-  * `.parallax-1` Behind static layer
-  * `.parallax--1` In front of static layer
+* parallax
+  * `.parallax-|number|` Moves *with* mouse. Ranges from 0 - 4.
+  * `.parallax--|number|` Moves *against* mouse. Ranges from 0 - 4.

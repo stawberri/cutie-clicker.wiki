@@ -9,5 +9,5 @@
         * `lv` *SchemeNumber* LV
   * `xp` *SchemeNumber* XP
   * `mp` *SchemeNumber* MP
-  * `lastXpDrain *timestamp* Last time XP was drained
+  * `lastXpDrain` *timestamp* Last time XP was drained
 * `ss.d` *object* Root sessionStorage object.

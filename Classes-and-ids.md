@@ -21,9 +21,16 @@
   * `#cutie-bar` Bottom status bar
     * `.cutie-bar-slot` `#cutie-bar-l` `#cutie-bar-r` `#cutie-bar-m` *cutie type*, *rarity* Cutie card holder.
       * `.cutie-card` Actual cutie cards
+        * `#cutie-bar-m #xp-gauge` XP gauge
 * `#layer-effects` Layer for fullscreen, over UI effects
 
-# Game (generic)
+# Reused
+* `.cutie-card`
+  * `.background`
+  * `.glyph` Text on cutie card
+  * `.foreground`
+  
+# Generic
 * *cutie type* `.cutie-|cutie type id|`
 * *rarity* `.rarity-|number|`
 * *cutie event* `.ce-|event name|`

@@ -8,4 +8,6 @@
         * `cutie` *string* Cutie type
         * `lv` *SchemeNumber* LV
   * `xp` *SchemeNumber* XP
+  * `mp` *SchemeNumber* MP
+  * `lastXpDrain *timestamp* Last time XP was drained
 * `ss.d` *object* Root sessionStorage object.

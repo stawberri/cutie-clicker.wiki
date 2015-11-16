@@ -10,5 +10,5 @@
   * `xp` *SchemeNumber* XP
   * `mp` *SchemeNumber* MP
   * `lastXpDrain` *timestamp* Last time XP was drained
-  * `tempClickStreakPassive` *boolean* Temporary, will be removed.
+  * `tempClickStreakPassive` `tempClickStreakTime` *boolean* Temporary, will be removed.
 * `ss.d` *object* Root sessionStorage object.

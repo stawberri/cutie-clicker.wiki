@@ -18,11 +18,11 @@
 * `#layer-ui` Layer UI elements go on
   * `#cutie-clicker` Giant, invisible button that players click on.
   * `#cutie-stats` A container for stats to go in
+  * `#burst` For bursting
   * `#cutie-bar` Bottom status bar
     * `.cutie-bar-slot` `#cutie-bar-l` `#cutie-bar-r` `#cutie-bar-m` *cutie type*, *rarity* Cutie card holder.
       * `.cutie-card` Actual cutie cards
         * `#cutie-bar-m #xp-gauge` XP gauge
-  * `#burst` For bursting
 * `#layer-effects` Layer for fullscreen, over UI effects
 
 # Reused

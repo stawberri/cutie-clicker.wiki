@@ -16,3 +16,7 @@
       * `add` *function* Add to click count
   * `util` *object* Helper methods
     * `rhanum` *function* Gets / sets numbers in data
+  * `loop` *object* Contains loop functions that run functions every interval!
+    * `task` Slowest loop
+    * `tick` Medium loop
+    * `render` Fastest loop

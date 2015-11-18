@@ -1,5 +1,6 @@
 * `cc` *object* Root cutie clicker object.
   * `v` *string* Version number
+  * `f` *boolean* Just a check to see if cc is running locally
   * `getScript` *function* Loads a script. Will be used to help with caching and updates.
   * `cuties` *function* Creates a cutie instance from cutie data
     * string *function* Cutie class for each cutie type

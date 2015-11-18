@@ -1,4 +1,5 @@
 * `cc` *object* Root cutie clicker object.
+  * `v` *string* Version number
   * `getScript` *function* Loads a script. Will be used to help with caching and updates.
   * `cuties` *function* Creates a cutie instance from cutie data
     * string *function* Cutie class for each cutie type
@@ -8,9 +9,6 @@
     * `m` `l` `r` *function* Get current cuties
   * `init` *function* Initialization function for first launching cutie clicker.
   * `ls` *object* Rhaboo localStorage object.
-    * `v` *number* Data version number.
-    * `d` *object* Stores all data cutie clicker needs to save.
-  * `ss` *object* Rhaboo sessionStorage object.
     * `v` *number* Data version number.
     * `d` *object* Stores all data cutie clicker needs to save.
   * `stats` *object* Player manipulation

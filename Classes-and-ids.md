@@ -24,6 +24,7 @@
       * `.cutie-card` Actual cutie cards
         * `#cutie-bar-m #xp-gauge` XP gauge
 * `#layer-effects` Layer for fullscreen, over UI effects
+* `#update-available` A message that an update is available! On top of everything else, for obvious reasons.
 
 # Reused
 * `.cutie-card`

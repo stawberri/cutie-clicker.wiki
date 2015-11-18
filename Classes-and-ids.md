@@ -22,11 +22,11 @@
     * `.cutie-bar-slot` `#cutie-bar-l` `#cutie-bar-r` `#cutie-bar-m` *cutie type*, *rarity* Cutie card holder.
       * `.cutie-card` Actual cutie cards
         * `#cutie-bar-m #xp-gauge` XP gauge
-  * `#burst` For bursting
-    * `#burst-content` Content for bursting
-    * `#burst-ui` UI for bursting
-      * `#burst-xp-gauge` An extra xp bar
 * `#layer-effects` Layer for fullscreen, over UI effects
+* `#layer-burst` For bursting
+  * `#burst-content` Content for bursting
+  * `#burst-ui` UI for bursting
+    * `#burst-xp-gauge` An extra xp bar
 * `#update-available` A message that an update is available! On top of everything else, for obvious reasons.
 
 # Reused

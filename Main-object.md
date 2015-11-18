@@ -1,4 +1,5 @@
 * `cc` *object* Root cutie clicker object.
+  * `getScript` *function* Loads a script
   * `cuties` *function* Creates a cutie instance from cutie data
     * string *function* Cutie class for each cutie type
       * `rarity` *number* Rarity of cutie

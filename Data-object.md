@@ -1,15 +1,14 @@
-* `ls.d` *object* Root localStorage object.
-  * `clicks` *number* Number of clicks cutie-clicker has received.
-  * `cuties` *object* Cutie data
-    * `current` *array* Array of current cutie indices
-      * number *number* A cutie index 
-    * `list` *array* Array of cuties
-      * number *object* A cutie
-        * `cutie` *string* Cutie type
-        * `lv` *SchemeNumber* LV
-  * `xp` *SchemeNumber* XP
-  * `mp` *SchemeNumber* MP
-  * `lastXpDrain` *timestamp* Last time XP was drained
-  * `burst` Burst object. Only exists during bursting.
-    * cutie *string* *SchemeNumber* BP
-  * `tempClickStreakPassive` `tempClickStreakTime` *boolean* Temporary, will be removed.
+* `clicks` *number* Number of clicks cutie-clicker has received.
+* `cuties` *object* Cutie data
+  * `current` *array* Array of current cutie indices
+    * number *number* A cutie index 
+  * `list` *array* Array of cuties
+    * number *object* A cutie
+      * `cutie` *string* Cutie type
+      * `lv` *SchemeNumber* LV
+* `xp` *SchemeNumber* XP
+* `mp` *SchemeNumber* MP
+* `lastXpDrain` *timestamp* Last time XP was drained
+* `burst` Burst object. Only exists during bursting.
+  * cutie *string* *SchemeNumber* BP
+* `tempClickStreakPassive` `tempClickStreakTime` *boolean* Temporary, will be removed.

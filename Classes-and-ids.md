@@ -27,6 +27,7 @@
   * `#burst-content` Content for bursting
   * `#burst-ui` UI for bursting
     * `#burst-xp-gauge` An extra xp bar
+  * `#burst-cover` Covers everything
 * `#update-available` A message that an update is available! On top of everything else, for obvious reasons.
 
 # Reused

@@ -11,4 +11,5 @@
 * `lastXpDrain` *timestamp* Last time XP was drained
 * `burst` Burst object. Only exists during bursting.
   * cutie *string* *SchemeNumber* BP
+* `preBurst` *true* setup stage for bursting
 * `tempClickStreakPassive` `tempClickStreakTime` *boolean* Temporary, will be removed.

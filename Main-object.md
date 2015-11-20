@@ -23,3 +23,4 @@
     * `render` *function* Fastest loop
   * `burstReady` *boolean* bursting is ready
   * `burstStart` *boolean* notify loop to start bursting
+  * `burstEnd` *number* notify loop to stop bursting (fail is negative, pass is positive)

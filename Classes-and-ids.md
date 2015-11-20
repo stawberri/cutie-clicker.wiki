@@ -25,9 +25,9 @@
 * `#layer-effects` Layer for fullscreen, over UI effects
 * `#layer-burst` For bursting
   * `#burst-content` Content for bursting
+  * `#burst-cover` Covers everything
   * `#burst-ui` UI for bursting
     * `#burst-xp-gauge` An extra xp bar
-  * `#burst-cover` Covers everything
 * `#update-available` A message that an update is available! On top of everything else, for obvious reasons.
 
 # Reused

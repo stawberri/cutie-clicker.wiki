@@ -42,7 +42,7 @@
 * *cutie event* `.ce-|event name|`
   * `mousedown` Mouse is currently held down over cutie
   * `recent-click` Mouse was (or is) held down recently (removed with timeout)
-* *cutie value* `.ce-|value name|`
+* *cutie value* `.cv-|value name|`
   * `xp-percentage-height` `xp-percentage-width` Sets element size to a percentage of targetxp.
 * parallax
   * `.parallax-|number|` Moves *with* mouse. Ranges from 0 - 4.

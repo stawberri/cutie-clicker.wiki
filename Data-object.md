@@ -12,4 +12,5 @@
 * `burst` Burst object. Only exists during bursting.
   * cutie *string* *SchemeNumber* BP
 * `preBurst` *true* setup stage for bursting
+* `postBurst` *number* finish up bursting
 * `tempClickStreakPassive` `tempClickStreakTime` *boolean* Temporary, will be removed.

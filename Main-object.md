@@ -21,5 +21,5 @@
     * `task` *function* Slowest loop
     * `tick` *function* Medium loop
     * `render` *function* Fastest loop
-  * `burst-ready` *boolean* bursting is ready
-  * `burst-start` *boolean* notify loop to start bursting
+  * `burstReady` *boolean* bursting is ready
+  * `burstStart` *boolean* notify loop to start bursting

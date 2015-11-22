@@ -45,6 +45,7 @@
   * `burst-ready` Bursting is ready
 * *cutie value* `.cv-|value name|`
   * `xp-percentage-height` `xp-percentage-width` Sets element size to a percentage of targetxp.
+  * `mp-cost` Sets content of element to mp cost converted version of `data-cost`
 * parallax
   * `.parallax-|number|` Moves *with* mouse. Ranges from 0 - 4.
   * `.parallax--|number|` Moves *against* mouse. Ranges from 0 - 4.

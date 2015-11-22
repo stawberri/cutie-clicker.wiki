@@ -19,6 +19,7 @@
   * `#cutie-clicker` Giant, invisible button that players click on.
   * `#menu` Menu
     * `#menu-top` Top bar of menu
+      * `#menu-close-button` Simply sends a click to cutie button.
       * `.menu-side` `.left` `.right` Containers for buttons for menu
         * `button` Individual buttons of menu. Have ids and stuff (refer to file for details)
     * `#menu-pane` Main window of menu. Only really exists for scrolling purposes.

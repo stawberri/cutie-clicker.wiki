@@ -17,8 +17,14 @@
   * `#layer-foreground` Layer in front of cuties
 * `#layer-ui` Layer UI elements go on
   * `#cutie-clicker` Giant, invisible button that players click on.
-  * `#cutie-stats` A container for stats to go in
+  * `#menu` Menu
+    * `#menu-top` Top bar of menu
+      * `.menu-side` `.left` `.right` Containers for buttons for menu
+        * `button` Individual buttons of menu. Have ids and stuff (refer to file for details)
+    * `#menu-pane` Main window of menu. Only really exists for scrolling purposes.
+      * `#menu-content` Actual content of menu.
   * `#cutie-bar` Bottom status bar
+    * `#cutie-stats` A container for stats to go in
     * `.cutie-bar-slot` `#cutie-bar-l` `#cutie-bar-r` `#cutie-bar-m` *cutie type*, *rarity* Cutie card holder.
       * `.cutie-card` Actual cutie cards
         * `#cutie-bar-m #xp-gauge` XP gauge

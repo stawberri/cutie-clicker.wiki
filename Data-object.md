@@ -14,3 +14,8 @@
 * `preBurst` *true* setup stage for bursting
 * `postBurst` *number* finish up bursting
 * `tempClickStreakPassive` `tempClickStreakTime` *boolean* Temporary, will be removed.
+* `menu` *object* Menu data
+  * `active` *boolean* If menu is active
+  * `scrolltop` *number* scroll position from top
+  * `script` *string* currently active script
+  * `state` *object* menu state (depends on script)

@@ -1,3 +1,4 @@
+* `playedSince` *time* First time player started Cutie Clicker since this was added.
 * `clicks` *number* Number of clicks cutie-clicker has received.
 * `cuties` *object* Cutie data
   * `current` *array* Array of current cutie indices

@@ -20,3 +20,6 @@
   * `scrolltop` *number* scroll position from top
   * `script` *string* currently active script
   * `state` *object* menu state (depends on script)
+* `totalLv` total LV
+* `totalBurstSuccess` total burst successes
+* `totalBurstFails` total burst fails

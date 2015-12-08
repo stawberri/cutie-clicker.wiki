@@ -8,3 +8,4 @@
 * `fa-bar-chart` cc.stats
 * `fa-users` cc.cuties
 * `fa-database` Data update processing (persistent)
+* `fa-hand-pointer-o` FastClick

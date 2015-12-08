@@ -22,4 +22,4 @@
   * `state` *object* menu state (depends on script)
 * `totalLv` total LV
 * `totalBurstSuccess` total burst successes
-* `totalBurstFails` total burst fails
+* `totalBurstFail` total burst fails

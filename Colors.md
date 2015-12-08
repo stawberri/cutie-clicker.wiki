@@ -6,7 +6,6 @@
 1. `#7fff00` Chartreuse (fancy notebook)
 1. `#ff7f00` Orange (wax seal?)
 1. `#ff007f` Rose (rose gold?)
-1. Iridescent (magic)
 
 # Primary Stats
 * `#ffcc00` ♥ (Lv) - Amber

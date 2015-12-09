@@ -27,6 +27,6 @@
 * `cutieStats` *object* Cutie stats
   * cutie type *object* cutie type stats are for
     * `count` *SchemeNumber* number of cuties of this type acquired
-    * `lv` *SchemeNumber* total Lv for this cutie
-    * `burstSuccess` *SchemeNumber* burst successes for this cutie
-    * `burstFail` *SchemeNumber* burst failures for this cutie
+    * `totalLv` *SchemeNumber* total Lv for this cutie
+    * `totalBurstSuccess` *SchemeNumber* burst successes for this cutie
+    * `totalBurstFail` *SchemeNumber* burst failures for this cutie

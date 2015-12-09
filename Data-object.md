@@ -20,6 +20,13 @@
   * `scrolltop` *number* scroll position from top
   * `script` *string* currently active script
   * `state` *object* menu state (depends on script)
-* `totalLv` total LV
-* `totalBurstSuccess` total burst successes
-* `totalBurstFail` total burst fails
+* `totalCuties` *SchemeNumber* total number of cuties acquired
+* `totalLv` *SchemeNumber* total LV
+* `totalBurstSuccess` *SchemeNumber* total burst successes
+* `totalBurstFail` *SchemeNumber* total burst fails
+* `cutieStats` *object* Cutie stats
+  * cutie type *object* cutie type stats are for
+    * `count` *SchemeNumber* number of cuties of this type acquired
+    * `lv` *SchemeNumber* total Lv for this cutie
+    * `burstSuccess` *SchemeNumber* burst successes for this cutie
+    * `burstFail` *SchemeNumber* burst failures for this cutie

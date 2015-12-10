@@ -54,6 +54,7 @@
   * `xp-percentage-height` `xp-percentage-width` Sets element size to a percentage of targetxp.
   * `mp-cost` Sets content of element to mp cost converted version of `data-cost`
   * `cutie-count` Number of cuties
+  * `empathy` current empathy
 * *cutie symbol* `.cs-|value name|`
   * base class with stuff for all the symbols (like `fa`)
   * `love` ♥

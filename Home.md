@@ -1,1 +1,1 @@
-Currently unused.
+Hi! [Wannya play Cutie Clicker](http://cc.aideen.pw)?
